@@ -1,0 +1,5 @@
+
+Sequence ID: NC_000913.3 Escherichia coli str. K-12 substr. MG1655, complete genome
+Length: 4641652
+GC Content: 50.79%
+Nucleotide Composition: {'A': 1142742, 'T': 1141382, 'G': 1177437, 'C': 1180091, 'N': 0}
